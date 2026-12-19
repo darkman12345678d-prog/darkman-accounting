@@ -1,0 +1,33 @@
+{
+  "name": "darkman-accounting-pro",
+  "productName": "Darkman Accounting Pro",
+  "version": "1.0.0",
+  "description": "Persian accounting app with admin, accountant and attendance panels",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis portable"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "ir.darkman.accounting",
+    "productName": "Darkman Accounting Pro",
+    "files": [
+      "main.js",
+      "index.html"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}
